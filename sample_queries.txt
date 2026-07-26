@@ -1,0 +1,15 @@
+1. What is Agentic AI?
+
+2. Explain AI agents architecture.
+
+3. How do autonomous agents work?
+
+4. What are the components of Agentic AI systems?
+
+5. Explain planning and reasoning in AI agents.
+
+6. Difference between traditional AI and Agentic AI.
+
+7. What is the role of memory in AI agents?
+
+8. Explain decision making in autonomous systems.
